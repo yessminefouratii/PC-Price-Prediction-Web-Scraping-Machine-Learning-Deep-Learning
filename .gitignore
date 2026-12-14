@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+.venv-ds/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (too large or sensitive)
+*.csv
+*.xlsx
+*.xls
+*.html
+*.bak
+
+# Keep essential files
+!data/feature_names.json
+!data/model_columns.json
+!models/model_comparison.csv
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Reports (keep only markdown and figures)
+reports/*.pdf
+
+# Streamlit
+.streamlit/secrets.toml

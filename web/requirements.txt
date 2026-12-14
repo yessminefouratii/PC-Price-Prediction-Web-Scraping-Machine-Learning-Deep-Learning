@@ -1,0 +1,8 @@
+# Dépendances de l'application web PC Price AI
+streamlit>=1.40
+altair>=5.0
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=2.1
+joblib>=1.4

@@ -1,0 +1,1540 @@
+{
+  "model": {
+    "type": "XGBRegressor",
+    "name": "XGBoost (base)",
+    "n_estimators": 400,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 1.0,
+    "n_features": 169
+  },
+  "metrics": {
+    "MAE": 480.03186694729715,
+    "RMSE": 1035.293261909543,
+    "R2": 0.6810305104310431,
+    "MSE": 1071832.1381553013,
+    "n_train": 620,
+    "n_test": 155,
+    "n_features": 169,
+    "residual_quantiles": {
+      "0.05": -940.842236328125,
+      "0.1": -542.344921875,
+      "0.25": -215.64898681640625,
+      "0.5": -8.441162109375,
+      "0.75": 197.96514892578125,
+      "0.9": 559.2789062499999,
+      "0.95": 972.8624755859307
+    },
+    "abs_error_quantiles": {
+      "0.25": 105.87626647949219,
+      "0.5": 210.9619140625,
+      "0.75": 520.9371948242188,
+      "0.9": 944.1700683593749,
+      "0.95": 1408.1411132812482
+    },
+    "relative_abs_error_median": 0.22935830078125
+  },
+  "selection": {
+    "base_cv_mae": 428.1749869346619,
+    "base_cv_std": 28.117495880846835,
+    "improved_cv_mae": 428.3897763283022,
+    "improved_cv_std": 36.62988233677225,
+    "improved_test_mae": 462.8751405285251,
+    "improved_test_rmse": 1082.4789224751787,
+    "improved_test_r2": 0.6512925179337294,
+    "rule": "MAE de validation croisée 5-fold la plus faible sur le train"
+  },
+  "market": {
+    "n_rows": 775,
+    "price_mean": 1502.2864516129032,
+    "price_median": 1200.0,
+    "price_min": 80.0,
+    "price_max": 15550.0,
+    "price_q10": 299.0,
+    "price_q25": 565.0,
+    "price_q75": 1890.0,
+    "price_q90": 2990.0,
+    "n_portable": 453,
+    "n_fixe": 283,
+    "n_tout_en_un": 12,
+    "n_inconnu": 27
+  },
+  "categories": {
+    "type_pc": [
+      {
+        "value": "portable",
+        "count": 453,
+        "median_price": 1350.0
+      },
+      {
+        "value": "fixe",
+        "count": 283,
+        "median_price": 890.0
+      },
+      {
+        "value": "inconnu",
+        "count": 27,
+        "median_price": 650.0
+      },
+      {
+        "value": "tout_en_un",
+        "count": 12,
+        "median_price": 975.0
+      }
+    ],
+    "marque": [
+      {
+        "value": "hp",
+        "count": 153,
+        "median_price": 700.0
+      },
+      {
+        "value": "lenovo",
+        "count": 123,
+        "median_price": 1247.0
+      },
+      {
+        "value": "assemble",
+        "count": 119,
+        "median_price": 1750.0
+      },
+      {
+        "value": "dell",
+        "count": 95,
+        "median_price": 845.0
+      },
+      {
+        "value": "apple",
+        "count": 75,
+        "median_price": 1650.0
+      },
+      {
+        "value": "asus",
+        "count": 59,
+        "median_price": 1380.0
+      },
+      {
+        "value": "inconnu",
+        "count": 38,
+        "median_price": 650.0
+      },
+      {
+        "value": "msi",
+        "count": 32,
+        "median_price": 2050.0
+      },
+      {
+        "value": "autre",
+        "count": 20,
+        "median_price": 370.0
+      },
+      {
+        "value": "acer",
+        "count": 19,
+        "median_price": 480.0
+      },
+      {
+        "value": "samsung",
+        "count": 9,
+        "median_price": 400.0
+      },
+      {
+        "value": "microsoft",
+        "count": 8,
+        "median_price": 1470.0
+      },
+      {
+        "value": "toshiba",
+        "count": 7,
+        "median_price": 390.0
+      },
+      {
+        "value": "gigabyte",
+        "count": 7,
+        "median_price": 3190.0
+      },
+      {
+        "value": "discovery",
+        "count": 6,
+        "median_price": 270.0
+      },
+      {
+        "value": "nec",
+        "count": 5,
+        "median_price": 120.0
+      }
+    ],
+    "gamme": [
+      {
+        "value": "inconnue",
+        "count": 391,
+        "median_price": 980.0
+      },
+      {
+        "value": "autre",
+        "count": 100,
+        "median_price": 1550.0
+      },
+      {
+        "value": "thinkpad",
+        "count": 45,
+        "median_price": 1600.0
+      },
+      {
+        "value": "ideapad",
+        "count": 29,
+        "median_price": 1250.0
+      },
+      {
+        "value": "macbook_pro",
+        "count": 27,
+        "median_price": 1598.0
+      },
+      {
+        "value": "elitebook",
+        "count": 26,
+        "median_price": 1720.0
+      },
+      {
+        "value": "macbook_air",
+        "count": 26,
+        "median_price": 1790.0
+      },
+      {
+        "value": "latitude",
+        "count": 20,
+        "median_price": 1200.0
+      },
+      {
+        "value": "vivobook",
+        "count": 19,
+        "median_price": 1499.0
+      },
+      {
+        "value": "optiplex",
+        "count": 18,
+        "median_price": 465.0
+      },
+      {
+        "value": "compaq",
+        "count": 14,
+        "median_price": 190.0
+      },
+      {
+        "value": "probook",
+        "count": 12,
+        "median_price": 975.0
+      },
+      {
+        "value": "msi_thin",
+        "count": 12,
+        "median_price": 2440.0
+      },
+      {
+        "value": "tuf",
+        "count": 10,
+        "median_price": 2250.0
+      },
+      {
+        "value": "vostro",
+        "count": 9,
+        "median_price": 680.0
+      },
+      {
+        "value": "prodesk",
+        "count": 7,
+        "median_price": 450.0
+      },
+      {
+        "value": "macbook",
+        "count": 7,
+        "median_price": 3000.0
+      },
+      {
+        "value": "precision",
+        "count": 3,
+        "median_price": 2000.0
+      }
+    ],
+    "cpu_marque": [
+      {
+        "value": "intel",
+        "count": 550,
+        "median_price": 1100.0
+      },
+      {
+        "value": "inconnu",
+        "count": 116,
+        "median_price": 800.0
+      },
+      {
+        "value": "amd",
+        "count": 78,
+        "median_price": 1700.0
+      },
+      {
+        "value": "apple",
+        "count": 29,
+        "median_price": 3500.0
+      },
+      {
+        "value": "qualcomm",
+        "count": 2,
+        "median_price": 2644.5
+      }
+    ],
+    "cpu_famille": [
+      {
+        "value": "i5",
+        "count": 238,
+        "median_price": 1350.0
+      },
+      {
+        "value": "i7",
+        "count": 117,
+        "median_price": 1600.0
+      },
+      {
+        "value": "inconnu",
+        "count": 116,
+        "median_price": 800.0
+      },
+      {
+        "value": "i3",
+        "count": 98,
+        "median_price": 579.5
+      },
+      {
+        "value": "ryzen5",
+        "count": 56,
+        "median_price": 1650.0
+      },
+      {
+        "value": "autre",
+        "count": 32,
+        "median_price": 2395.0
+      },
+      {
+        "value": "core2duo",
+        "count": 21,
+        "median_price": 170.0
+      },
+      {
+        "value": "pentium",
+        "count": 19,
+        "median_price": 300.0
+      },
+      {
+        "value": "ryzen7",
+        "count": 14,
+        "median_price": 3099.5
+      },
+      {
+        "value": "celeron",
+        "count": 13,
+        "median_price": 700.0
+      },
+      {
+        "value": "core2quad",
+        "count": 10,
+        "median_price": 185.0
+      },
+      {
+        "value": "m1",
+        "count": 10,
+        "median_price": 2375.0
+      },
+      {
+        "value": "ultra7",
+        "count": 9,
+        "median_price": 5500.0
+      },
+      {
+        "value": "i9",
+        "count": 7,
+        "median_price": 3450.0
+      },
+      {
+        "value": "m4",
+        "count": 6,
+        "median_price": 5545.0
+      },
+      {
+        "value": "m5",
+        "count": 5,
+        "median_price": 4600.0
+      },
+      {
+        "value": "m2",
+        "count": 3,
+        "median_price": 2950.0
+      },
+      {
+        "value": "athlon",
+        "count": 1,
+        "median_price": 450.0
+      }
+    ],
+    "gpu_serie": [
+      {
+        "value": "inconnu",
+        "count": 409,
+        "median_price": 750.0
+      },
+      {
+        "value": "integre",
+        "count": 137,
+        "median_price": 1400.0
+      },
+      {
+        "value": "rtx",
+        "count": 109,
+        "median_price": 2500.0
+      },
+      {
+        "value": "gtx",
+        "count": 63,
+        "median_price": 1250.0
+      },
+      {
+        "value": "gt",
+        "count": 18,
+        "median_price": 825.0
+      },
+      {
+        "value": "mx",
+        "count": 18,
+        "median_price": 1315.0
+      },
+      {
+        "value": "rx",
+        "count": 11,
+        "median_price": 1650.0
+      },
+      {
+        "value": "quadro",
+        "count": 6,
+        "median_price": 1925.0
+      },
+      {
+        "value": "radeon",
+        "count": 4,
+        "median_price": 600.0
+      }
+    ],
+    "type_stockage": [
+      {
+        "value": "ssd",
+        "count": 358,
+        "median_price": 1694.0
+      },
+      {
+        "value": "inconnu",
+        "count": 276,
+        "median_price": 790.0
+      },
+      {
+        "value": "hdd",
+        "count": 109,
+        "median_price": 450.0
+      },
+      {
+        "value": "ssd_hdd",
+        "count": 31,
+        "median_price": 1100.0
+      },
+      {
+        "value": "emmc",
+        "count": 1,
+        "median_price": 700.0
+      }
+    ],
+    "etat": [
+      {
+        "value": "inconnu",
+        "count": 400,
+        "median_price": 1000.0
+      },
+      {
+        "value": "tres_bon",
+        "count": 122,
+        "median_price": 1100.0
+      },
+      {
+        "value": "bon",
+        "count": 96,
+        "median_price": 850.0
+      },
+      {
+        "value": "comme_neuf",
+        "count": 82,
+        "median_price": 1500.0
+      },
+      {
+        "value": "neuf",
+        "count": 75,
+        "median_price": 2000.0
+      }
+    ],
+    "os": [
+      {
+        "value": "inconnu",
+        "count": 554,
+        "median_price": 1200.0
+      },
+      {
+        "value": "windows_11",
+        "count": 113,
+        "median_price": 1600.0
+      },
+      {
+        "value": "windows_10",
+        "count": 68,
+        "median_price": 420.0
+      },
+      {
+        "value": "windows",
+        "count": 31,
+        "median_price": 750.0
+      },
+      {
+        "value": "macos",
+        "count": 8,
+        "median_price": 1400.0
+      },
+      {
+        "value": "linux",
+        "count": 1,
+        "median_price": 1200.0
+      }
+    ],
+    "location": [
+      {
+        "value": "tunis",
+        "count": 258,
+        "median_price": 750.0
+      },
+      {
+        "value": "sousse",
+        "count": 96,
+        "median_price": 1545.0
+      },
+      {
+        "value": "ariana",
+        "count": 79,
+        "median_price": 1400.0
+      },
+      {
+        "value": "ben_arous",
+        "count": 62,
+        "median_price": 1125.0
+      },
+      {
+        "value": "inconnu",
+        "count": 59,
+        "median_price": 1500.0
+      },
+      {
+        "value": "sfax",
+        "count": 44,
+        "median_price": 1265.0
+      },
+      {
+        "value": "kairouan",
+        "count": 37,
+        "median_price": 1250.0
+      },
+      {
+        "value": "nabeul",
+        "count": 28,
+        "median_price": 1170.0
+      },
+      {
+        "value": "la_manouba",
+        "count": 25,
+        "median_price": 1050.0
+      },
+      {
+        "value": "monastir",
+        "count": 23,
+        "median_price": 1000.0
+      },
+      {
+        "value": "bizerte",
+        "count": 16,
+        "median_price": 1150.0
+      },
+      {
+        "value": "gabes",
+        "count": 11,
+        "median_price": 1300.0
+      },
+      {
+        "value": "medenine",
+        "count": 8,
+        "median_price": 1375.0
+      },
+      {
+        "value": "jendouba",
+        "count": 8,
+        "median_price": 1875.0
+      },
+      {
+        "value": "mahdia",
+        "count": 5,
+        "median_price": 1200.0
+      },
+      {
+        "value": "zaghouan",
+        "count": 4,
+        "median_price": 375.0
+      },
+      {
+        "value": "gafsa",
+        "count": 3,
+        "median_price": 1250.0
+      },
+      {
+        "value": "kasserine",
+        "count": 3,
+        "median_price": 2000.0
+      },
+      {
+        "value": "sidi_bouzid",
+        "count": 2,
+        "median_price": 1735.0
+      },
+      {
+        "value": "tozeur",
+        "count": 1,
+        "median_price": 170.0
+      },
+      {
+        "value": "tataouine",
+        "count": 1,
+        "median_price": 750.0
+      },
+      {
+        "value": "beja",
+        "count": 1,
+        "median_price": 950.0
+      },
+      {
+        "value": "kebili",
+        "count": 1,
+        "median_price": 1000.0
+      }
+    ],
+    "region_groupee": [
+      {
+        "value": "autre",
+        "count": 371,
+        "median_price": 1200.0
+      },
+      {
+        "value": "tunis_belvedere",
+        "count": 87,
+        "median_price": 260.0
+      },
+      {
+        "value": "inconnu",
+        "count": 60,
+        "median_price": 1500.0
+      },
+      {
+        "value": "tunis",
+        "count": 51,
+        "median_price": 1500.0
+      },
+      {
+        "value": "kairouan",
+        "count": 32,
+        "median_price": 1310.0
+      },
+      {
+        "value": "centre_ville_lafayette",
+        "count": 24,
+        "median_price": 2440.0
+      },
+      {
+        "value": "kalaa_sghira",
+        "count": 20,
+        "median_price": 2490.0
+      },
+      {
+        "value": "sousse",
+        "count": 18,
+        "median_price": 800.0
+      },
+      {
+        "value": "sakiet_ezzit",
+        "count": 18,
+        "median_price": 1265.0
+      },
+      {
+        "value": "la_marsa",
+        "count": 16,
+        "median_price": 1150.0
+      },
+      {
+        "value": "ariana",
+        "count": 14,
+        "median_price": 1125.0
+      },
+      {
+        "value": "akouda",
+        "count": 13,
+        "median_price": 1650.0
+      },
+      {
+        "value": "nabeul",
+        "count": 12,
+        "median_price": 1175.0
+      },
+      {
+        "value": "boumhel",
+        "count": 12,
+        "median_price": 1650.0
+      },
+      {
+        "value": "le_bardo",
+        "count": 12,
+        "median_price": 1849.5
+      },
+      {
+        "value": "ben_arous",
+        "count": 11,
+        "median_price": 1500.0
+      },
+      {
+        "value": "menzah",
+        "count": 4,
+        "median_price": 1100.0
+      }
+    ]
+  },
+  "brand_gammes": {
+    "acer": [
+      {
+        "value": "autre",
+        "count": 9
+      }
+    ],
+    "apple": [
+      {
+        "value": "macbook_pro",
+        "count": 27
+      },
+      {
+        "value": "macbook_air",
+        "count": 26
+      },
+      {
+        "value": "autre",
+        "count": 14
+      },
+      {
+        "value": "macbook",
+        "count": 7
+      }
+    ],
+    "assemble": [],
+    "asus": [
+      {
+        "value": "vivobook",
+        "count": 19
+      },
+      {
+        "value": "autre",
+        "count": 11
+      },
+      {
+        "value": "tuf",
+        "count": 10
+      }
+    ],
+    "autre": [
+      {
+        "value": "autre",
+        "count": 2
+      }
+    ],
+    "dell": [
+      {
+        "value": "latitude",
+        "count": 20
+      },
+      {
+        "value": "optiplex",
+        "count": 18
+      },
+      {
+        "value": "autre",
+        "count": 11
+      },
+      {
+        "value": "vostro",
+        "count": 9
+      },
+      {
+        "value": "precision",
+        "count": 3
+      }
+    ],
+    "discovery": [],
+    "gigabyte": [],
+    "hp": [
+      {
+        "value": "elitebook",
+        "count": 26
+      },
+      {
+        "value": "autre",
+        "count": 17
+      },
+      {
+        "value": "compaq",
+        "count": 14
+      },
+      {
+        "value": "probook",
+        "count": 12
+      },
+      {
+        "value": "prodesk",
+        "count": 7
+      }
+    ],
+    "inconnu": [
+      {
+        "value": "autre",
+        "count": 1
+      }
+    ],
+    "lenovo": [
+      {
+        "value": "thinkpad",
+        "count": 45
+      },
+      {
+        "value": "ideapad",
+        "count": 29
+      },
+      {
+        "value": "autre",
+        "count": 18
+      }
+    ],
+    "microsoft": [
+      {
+        "value": "autre",
+        "count": 8
+      }
+    ],
+    "msi": [
+      {
+        "value": "msi_thin",
+        "count": 12
+      },
+      {
+        "value": "autre",
+        "count": 7
+      }
+    ],
+    "nec": [],
+    "samsung": [
+      {
+        "value": "autre",
+        "count": 2
+      }
+    ],
+    "toshiba": []
+  },
+  "num_defaults": {
+    "cpu_generation": {
+      "median": 8.0,
+      "q10": 0.0,
+      "q90": 13.0,
+      "min": 0.0,
+      "max": 16.0
+    },
+    "ram_go": {
+      "median": 12.0,
+      "q10": 4.0,
+      "q90": 16.0,
+      "min": 2.0,
+      "max": 64.0
+    },
+    "ssd_go": {
+      "median": 0.0,
+      "q10": 0.0,
+      "q90": 512.0,
+      "min": 0.0,
+      "max": 2000.0
+    },
+    "hdd_go": {
+      "median": 0.0,
+      "q10": 0.0,
+      "q90": 0.0,
+      "min": 0.0,
+      "max": 2000.0
+    },
+    "ecran_pouces": {
+      "median": 15.6,
+      "q10": 0.0,
+      "q90": 17.0,
+      "min": 0.0,
+      "max": 27.0
+    },
+    "ecran_hz": {
+      "median": 60.0,
+      "q10": 60.0,
+      "q90": 75.0,
+      "min": 60.0,
+      "max": 320.0
+    },
+    "gpu_numero": {
+      "median": 0.0,
+      "q10": 0.0,
+      "q90": 3050.0,
+      "min": 0.0,
+      "max": 7600.0
+    },
+    "nb_annonces_vendeur": {
+      "median": 1.0,
+      "q10": 1.0,
+      "q90": 26.0,
+      "min": 1.0,
+      "max": 186.0
+    },
+    "age_jours": {
+      "median": 33.70137731481481,
+      "q10": 2.746594907407408,
+      "q90": 82.25133101851851,
+      "min": 0.0009375,
+      "max": 89.94927083333333
+    },
+    "longueur_titre": {
+      "median": 30.0,
+      "q10": 10.0,
+      "q90": 76.0,
+      "min": 2.0,
+      "max": 314.0
+    },
+    "longueur_description": {
+      "median": 290.0,
+      "q10": 45.0,
+      "q90": 717.6,
+      "min": 1.0,
+      "max": 1617.0
+    },
+    "nb_mots_description": {
+      "median": 46.0,
+      "q10": 9.0,
+      "q90": 112.0,
+      "min": 0.0,
+      "max": 247.0
+    }
+  },
+  "gpu_numero_by_serie": {
+    "gt": 720.0,
+    "gtx": 1650.0,
+    "mx": 350.0,
+    "quadro": 1500.0,
+    "radeon": 385.0,
+    "rtx": 3060.0,
+    "rx": 580.0
+  },
+  "cpu_generation_by_family": {
+    "athlon": 0.0,
+    "autre": 14.0,
+    "celeron": 0.0,
+    "core2duo": 0.0,
+    "core2quad": 0.0,
+    "i3": 8.0,
+    "i5": 11.0,
+    "i7": 10.0,
+    "i9": 13.0,
+    "inconnu": 0.0,
+    "m1": 0.0,
+    "m2": 0.0,
+    "m4": 0.0,
+    "m5": 0.0,
+    "pentium": 0.0,
+    "ryzen5": 5.0,
+    "ryzen7": 5.0,
+    "ultra7": 15.0
+  },
+  "ecran_pouces_by_type": {
+    "fixe": 0.0,
+    "inconnu": 15.6,
+    "portable": 15.6,
+    "tout_en_un": 21.5
+  },
+  "importances": [
+    {
+      "feature": "cpu_famille",
+      "label": "Famille CPU",
+      "gain": 41501612.296875,
+      "pct": 22.42353065741565
+    },
+    {
+      "feature": "cpu_marque",
+      "label": "Marque CPU",
+      "gain": 29998036.625,
+      "pct": 16.208090642628243
+    },
+    {
+      "feature": "gpu_serie",
+      "label": "Série GPU",
+      "gain": 16604560.7421875,
+      "pct": 8.971528002139758
+    },
+    {
+      "feature": "region_groupee",
+      "label": "Quartier / zone",
+      "gain": 15384978.57421875,
+      "pct": 8.31258159935762
+    },
+    {
+      "feature": "gamme",
+      "label": "Gamme",
+      "gain": 11194943.6328125,
+      "pct": 6.048684565859947
+    },
+    {
+      "feature": "gpu_numero",
+      "label": "Modèle GPU",
+      "gain": 10468013.0,
+      "pct": 5.65592027482268
+    },
+    {
+      "feature": "location",
+      "label": "Gouvernorat",
+      "gain": 7553202.3046875,
+      "pct": 4.081033339843906
+    },
+    {
+      "feature": "ram_go",
+      "label": "RAM (Go)",
+      "gain": 7269464.5,
+      "pct": 3.927728371435316
+    },
+    {
+      "feature": "ssd_go",
+      "label": "SSD (Go)",
+      "gain": 5376052.5,
+      "pct": 2.9047083083734377
+    },
+    {
+      "feature": "marque",
+      "label": "Marque",
+      "gain": 4787613.140625,
+      "pct": 2.5867715515894396
+    },
+    {
+      "feature": "etat_ordre",
+      "label": "État (ordinal)",
+      "gain": 4386649.0,
+      "pct": 2.3701286020212846
+    },
+    {
+      "feature": "type_stockage",
+      "label": "Type de stockage",
+      "gain": 4030001.25,
+      "pct": 2.1774300220524894
+    },
+    {
+      "feature": "est_gaming",
+      "label": "Profil gaming",
+      "gain": 3433038.25,
+      "pct": 1.8548878992046314
+    },
+    {
+      "feature": "os",
+      "label": "Système d'exploitation",
+      "gain": 2403719.0703125,
+      "pct": 1.2987415495909673
+    },
+    {
+      "feature": "type_pc",
+      "label": "Type de PC",
+      "gain": 2136602.8671875,
+      "pct": 1.1544173164257678
+    },
+    {
+      "feature": "est_pro",
+      "label": "Profil professionnel",
+      "gain": 1750317.75,
+      "pct": 0.9457055173323738
+    },
+    {
+      "feature": "cpu_generation",
+      "label": "Génération CPU",
+      "gain": 1743624.5,
+      "pct": 0.9420891205644814
+    },
+    {
+      "feature": "a_hdd",
+      "label": "Présence HDD",
+      "gain": 1299068.0,
+      "pct": 0.7018929991368322
+    },
+    {
+      "feature": "stockage_total_go",
+      "label": "Stockage total (Go)",
+      "gain": 1147382.875,
+      "pct": 0.619936760271203
+    },
+    {
+      "feature": "garantie",
+      "label": "Garantie",
+      "gain": 1050217.0,
+      "pct": 0.5674375474374602
+    },
+    {
+      "feature": "ecran_pouces",
+      "label": "Taille écran (pouces)",
+      "gain": 924686.3125,
+      "pct": 0.4996126832016516
+    },
+    {
+      "feature": "etat",
+      "label": "État",
+      "gain": 875728.1875,
+      "pct": 0.4731603610842829
+    },
+    {
+      "feature": "longueur_titre",
+      "label": "Longueur du titre",
+      "gain": 845783.75,
+      "pct": 0.4569812303195035
+    },
+    {
+      "feature": "jour_semaine",
+      "label": "Jour de semaine",
+      "gain": 824222.375,
+      "pct": 0.445331510547895
+    },
+    {
+      "feature": "longueur_description",
+      "label": "Longueur description",
+      "gain": 773362.3125,
+      "pct": 0.41785156199677087
+    },
+    {
+      "feature": "gpu_numero_manquant",
+      "label": "Numéro GPU manquant",
+      "gain": 747890.75,
+      "pct": 0.40408914817715075
+    },
+    {
+      "feature": "nb_mots_description",
+      "label": "Mots dans la description",
+      "gain": 633993.375,
+      "pct": 0.34254982141938095
+    },
+    {
+      "feature": "ecran_inclus_inconnu",
+      "label": "Écran inclus inconnu",
+      "gain": 632472.75,
+      "pct": 0.3417282200545467
+    },
+    {
+      "feature": "ecran_hz",
+      "label": "Fréquence écran (Hz)",
+      "gain": 601237.6875,
+      "pct": 0.32485175808615757
+    },
+    {
+      "feature": "cpu_gen_manquant",
+      "label": "Génération CPU manquante",
+      "gain": 575792.25,
+      "pct": 0.3111034597359374
+    },
+    {
+      "feature": "hdd_go",
+      "label": "HDD (Go)",
+      "gain": 498194.46875,
+      "pct": 0.2691769867507462
+    },
+    {
+      "feature": "age_jours",
+      "label": "Ancienneté (jours)",
+      "gain": 469890.96875,
+      "pct": 0.253884462801985
+    },
+    {
+      "feature": "ecran_inclus",
+      "label": "Écran inclus",
+      "gain": 437348.96875,
+      "pct": 0.23630185590387742
+    },
+    {
+      "feature": "batterie_hs",
+      "label": "Batterie HS",
+      "gain": 410308.53125,
+      "pct": 0.2216917710008184
+    },
+    {
+      "feature": "ecran_manquant",
+      "label": "Écran manquant",
+      "gain": 383833.03125,
+      "pct": 0.20738692468126685
+    },
+    {
+      "feature": "stockage_manquant",
+      "label": "Stockage manquant",
+      "gain": 291852.625,
+      "pct": 0.15768944679355293
+    },
+    {
+      "feature": "ratio_stockage_ram",
+      "label": "Ratio stockage / RAM",
+      "gain": 252388.59375,
+      "pct": 0.13636683146310669
+    },
+    {
+      "feature": "ram_manquant",
+      "label": "RAM manquante",
+      "gain": 244875.796875,
+      "pct": 0.13230762938092194
+    },
+    {
+      "feature": "vendeur_pro",
+      "label": "Vendeur professionnel",
+      "gain": 226710.1875,
+      "pct": 0.12249265892104846
+    },
+    {
+      "feature": "stockage_type_inconnu",
+      "label": "Type de stockage inconnu",
+      "gain": 213404.03125,
+      "pct": 0.11530327551902808
+    },
+    {
+      "feature": "ssd_manquant",
+      "label": "SSD manquant",
+      "gain": 185283.234375,
+      "pct": 0.10010946699113624
+    },
+    {
+      "feature": "tactile",
+      "label": "Écran tactile",
+      "gain": 180688.53125,
+      "pct": 0.09762692569495342
+    },
+    {
+      "feature": "a_ssd",
+      "label": "Présence SSD",
+      "gain": 157443.09375,
+      "pct": 0.08506729845209716
+    },
+    {
+      "feature": "nb_annonces_vendeur",
+      "label": "Annonces du vendeur",
+      "gain": 121756.2734375,
+      "pct": 0.06578552926157145
+    },
+    {
+      "feature": "hz_manquant",
+      "label": "Fréquence écran manquante",
+      "gain": 52386.2109375,
+      "pct": 0.02830453425712634
+    }
+  ],
+  "labels": {
+    "cpu_generation": "Génération CPU",
+    "ram_go": "RAM (Go)",
+    "ssd_go": "SSD (Go)",
+    "hdd_go": "HDD (Go)",
+    "stockage_total_go": "Stockage total (Go)",
+    "stockage_total_estime": "Stockage total estimé",
+    "stockage_go_log": "Stockage (log)",
+    "ecran_pouces": "Taille écran (pouces)",
+    "ecran_hz": "Fréquence écran (Hz)",
+    "gpu_numero": "Modèle GPU",
+    "nb_annonces_vendeur": "Annonces du vendeur",
+    "nb_annonces_vendeur_log": "Annonces vendeur (log)",
+    "age_jours": "Ancienneté (jours)",
+    "mois_publication": "Mois de publication",
+    "jour_semaine": "Jour de semaine",
+    "longueur_titre": "Longueur du titre",
+    "longueur_description": "Longueur description",
+    "nb_mots_description": "Mots dans la description",
+    "etat_ordre": "État (ordinal)",
+    "ratio_stockage_ram": "Ratio stockage / RAM",
+    "ram_manquant": "RAM manquante",
+    "stockage_manquant": "Stockage manquant",
+    "ecran_manquant": "Écran manquant",
+    "hz_manquant": "Fréquence écran manquante",
+    "cpu_gen_manquant": "Génération CPU manquante",
+    "gpu_numero_manquant": "Numéro GPU manquant",
+    "gpu_inconnu": "GPU inconnu",
+    "stockage_type_inconnu": "Type de stockage inconnu",
+    "ssd_manquant": "SSD manquant",
+    "hdd_manquant": "HDD manquant",
+    "ecran_inclus_inconnu": "Écran inclus inconnu",
+    "type_pc": "Type de PC",
+    "marque": "Marque",
+    "gamme": "Gamme",
+    "cpu_marque": "Marque CPU",
+    "cpu_famille": "Famille CPU",
+    "gpu_serie": "Série GPU",
+    "type_stockage": "Type de stockage",
+    "etat": "État",
+    "os": "Système d'exploitation",
+    "location": "Gouvernorat",
+    "region_groupee": "Quartier / zone",
+    "tactile": "Écran tactile",
+    "batterie_hs": "Batterie HS",
+    "defaut": "Défaut signalé",
+    "ecran_inclus": "Écran inclus",
+    "garantie": "Garantie",
+    "vendeur_pro": "Vendeur professionnel",
+    "gpu_dedie": "GPU dédié",
+    "a_ssd": "Présence SSD",
+    "a_hdd": "Présence HDD",
+    "est_gaming": "Profil gaming",
+    "est_pro": "Profil professionnel",
+    "est_apple": "Apple"
+  },
+  "cat_cols": [
+    "type_pc",
+    "marque",
+    "gamme",
+    "cpu_marque",
+    "cpu_famille",
+    "gpu_serie",
+    "type_stockage",
+    "etat",
+    "os",
+    "location",
+    "region_groupee"
+  ],
+  "num_cols": [
+    "cpu_generation",
+    "ram_go",
+    "ssd_go",
+    "hdd_go",
+    "stockage_total_go",
+    "stockage_total_estime",
+    "stockage_go_log",
+    "ecran_pouces",
+    "ecran_hz",
+    "gpu_numero",
+    "nb_annonces_vendeur",
+    "nb_annonces_vendeur_log",
+    "age_jours",
+    "mois_publication",
+    "jour_semaine",
+    "longueur_titre",
+    "longueur_description",
+    "nb_mots_description",
+    "etat_ordre",
+    "ratio_stockage_ram",
+    "ram_manquant",
+    "stockage_manquant",
+    "ecran_manquant",
+    "hz_manquant",
+    "cpu_gen_manquant",
+    "gpu_numero_manquant",
+    "gpu_inconnu",
+    "stockage_type_inconnu",
+    "ssd_manquant",
+    "hdd_manquant",
+    "ecran_inclus_inconnu"
+  ],
+  "bool_cols": [
+    "tactile",
+    "batterie_hs",
+    "defaut",
+    "ecran_inclus",
+    "garantie",
+    "vendeur_pro",
+    "gpu_dedie",
+    "a_ssd",
+    "a_hdd",
+    "est_gaming",
+    "est_pro",
+    "est_apple"
+  ],
+  "feature_names": [
+    "cpu_generation",
+    "ram_go",
+    "ssd_go",
+    "hdd_go",
+    "stockage_total_go",
+    "stockage_total_estime",
+    "stockage_go_log",
+    "ecran_pouces",
+    "ecran_hz",
+    "gpu_numero",
+    "nb_annonces_vendeur",
+    "nb_annonces_vendeur_log",
+    "age_jours",
+    "mois_publication",
+    "jour_semaine",
+    "longueur_titre",
+    "longueur_description",
+    "nb_mots_description",
+    "etat_ordre",
+    "ratio_stockage_ram",
+    "ram_manquant",
+    "stockage_manquant",
+    "ecran_manquant",
+    "hz_manquant",
+    "cpu_gen_manquant",
+    "gpu_numero_manquant",
+    "gpu_inconnu",
+    "stockage_type_inconnu",
+    "ssd_manquant",
+    "hdd_manquant",
+    "ecran_inclus_inconnu",
+    "type_pc_fixe",
+    "type_pc_inconnu",
+    "type_pc_portable",
+    "type_pc_tout_en_un",
+    "marque_acer",
+    "marque_apple",
+    "marque_assemble",
+    "marque_asus",
+    "marque_autre",
+    "marque_dell",
+    "marque_discovery",
+    "marque_gigabyte",
+    "marque_hp",
+    "marque_inconnu",
+    "marque_lenovo",
+    "marque_microsoft",
+    "marque_msi",
+    "marque_nec",
+    "marque_samsung",
+    "marque_toshiba",
+    "gamme_autre",
+    "gamme_compaq",
+    "gamme_elitebook",
+    "gamme_ideapad",
+    "gamme_inconnue",
+    "gamme_latitude",
+    "gamme_macbook",
+    "gamme_macbook_air",
+    "gamme_macbook_pro",
+    "gamme_msi_thin",
+    "gamme_optiplex",
+    "gamme_precision",
+    "gamme_probook",
+    "gamme_prodesk",
+    "gamme_thinkpad",
+    "gamme_tuf",
+    "gamme_vivobook",
+    "gamme_vostro",
+    "cpu_marque_amd",
+    "cpu_marque_apple",
+    "cpu_marque_inconnu",
+    "cpu_marque_intel",
+    "cpu_marque_qualcomm",
+    "cpu_famille_athlon",
+    "cpu_famille_autre",
+    "cpu_famille_celeron",
+    "cpu_famille_core2duo",
+    "cpu_famille_core2quad",
+    "cpu_famille_i3",
+    "cpu_famille_i5",
+    "cpu_famille_i7",
+    "cpu_famille_i9",
+    "cpu_famille_inconnu",
+    "cpu_famille_m1",
+    "cpu_famille_m2",
+    "cpu_famille_m4",
+    "cpu_famille_m5",
+    "cpu_famille_pentium",
+    "cpu_famille_ryzen5",
+    "cpu_famille_ryzen7",
+    "cpu_famille_ultra7",
+    "gpu_serie_gt",
+    "gpu_serie_gtx",
+    "gpu_serie_inconnu",
+    "gpu_serie_integre",
+    "gpu_serie_mx",
+    "gpu_serie_quadro",
+    "gpu_serie_radeon",
+    "gpu_serie_rtx",
+    "gpu_serie_rx",
+    "type_stockage_emmc",
+    "type_stockage_hdd",
+    "type_stockage_inconnu",
+    "type_stockage_ssd",
+    "type_stockage_ssd_hdd",
+    "etat_bon",
+    "etat_comme_neuf",
+    "etat_inconnu",
+    "etat_neuf",
+    "etat_tres_bon",
+    "os_inconnu",
+    "os_linux",
+    "os_macos",
+    "os_windows",
+    "os_windows_10",
+    "os_windows_11",
+    "location_ariana",
+    "location_beja",
+    "location_ben_arous",
+    "location_bizerte",
+    "location_gabes",
+    "location_gafsa",
+    "location_inconnu",
+    "location_jendouba",
+    "location_kairouan",
+    "location_kasserine",
+    "location_kebili",
+    "location_la_manouba",
+    "location_mahdia",
+    "location_medenine",
+    "location_monastir",
+    "location_nabeul",
+    "location_sfax",
+    "location_sidi_bouzid",
+    "location_sousse",
+    "location_tataouine",
+    "location_tozeur",
+    "location_tunis",
+    "location_zaghouan",
+    "region_groupee_akouda",
+    "region_groupee_ariana",
+    "region_groupee_autre",
+    "region_groupee_ben_arous",
+    "region_groupee_boumhel",
+    "region_groupee_centre_ville_lafayette",
+    "region_groupee_inconnu",
+    "region_groupee_kairouan",
+    "region_groupee_kalaa_sghira",
+    "region_groupee_la_marsa",
+    "region_groupee_le_bardo",
+    "region_groupee_menzah",
+    "region_groupee_nabeul",
+    "region_groupee_sakiet_ezzit",
+    "region_groupee_sousse",
+    "region_groupee_tunis",
+    "region_groupee_tunis_belvedere",
+    "tactile",
+    "batterie_hs",
+    "defaut",
+    "ecran_inclus",
+    "garantie",
+    "vendeur_pro",
+    "gpu_dedie",
+    "a_ssd",
+    "a_hdd",
+    "est_gaming",
+    "est_pro",
+    "est_apple"
+  ],
+  "source": {
+    "site": "Tayara.tn",
+    "target": "prix_final (DT)",
+    "train_test": "split stratifié 80/20 (620 / 155)",
+    "selection": "validation croisée 5-fold sur le train, évaluation unique sur le test"
+  }
+}
