@@ -23,17 +23,30 @@ ENV/
 *.swo
 *~
 
-# Data files (too large or sensitive)
-*.csv
-*.xlsx
-*.xls
-*.html
-*.bak
+# Data files (too large or sensitive - exclude raw data)
+data/raw.csv
+data/*.bak
+data/controle_extraction.xlsx
+data/dataconservé*.csv
+data/dernierversion.csv
+data/dernierversion_doublons.csv
+data/dernierversion_exclues.csv
+data/fiche_sample.html
+data/page_sample.html
 
-# Keep essential files
+# Keep essential small files
 !data/feature_names.json
 !data/model_columns.json
+!data/rapport_pretraitement.md
 !models/model_comparison.csv
+
+# Keep processed datasets (comment out if too large)
+!data/dernierversion_ml.csv
+!data/dernierversion_features_clean.csv
+!data/X_train.csv
+!data/X_test.csv
+!data/y_train.csv
+!data/y_test.csv
 
 # Logs
 logs/
